@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Supply of Office Furniture for gaya",
+    "organization": "Ministry of Education",
+    "city": "gaya",
+    "state": "Bihar",
+    "value": 7655237,
+    "deadline": "2026-01-10",
+    "source": "GeM Portal",
+    "url": "https://gem.gov.in/bid/78552"
+  },
+  {
+    "title": "IT Equipment Supply - Bihar",
+    "organization": "State IT Department",
+    "city": "gaya",
+    "state": "Bihar",
+    "value": 14503168,
+    "deadline": "2026-01-20",
+    "source": "GeM Portal",
+    "url": "https://gem.gov.in/bid/58148"
+  },
+  {
+    "title": "Construction of Government Building in gaya",
+    "organization": "Public Works Department",
+    "city": "gaya",
+    "state": "Bihar",
+    "value": 33606713,
+    "deadline": "2026-01-28",
+    "source": "eProcure",
+    "url": "https://eprocure.gov.in/tender/77159"
+  },
+  {
+    "title": "Medical Equipment Supply for Bihar Hospitals",
+    "organization": "Health Department",
+    "city": "gaya",
+    "state": "Bihar",
+    "value": 3397274,
+    "deadline": "2026-01-02",
+    "source": "eProcure",
+    "url": "https://eprocure.gov.in/tender/72120"
+  },
+  {
+    "title": "Road Development Project - gaya, Bihar",
+    "organization": "Bihar PWD",
+    "city": "gaya",
+    "state": "Bihar",
+    "value": 21955698,
+    "deadline": "2026-01-17",
+    "source": "Bihar Portal",
+    "url": "https://bihar.gov.in/tender/45328"
+  },
+  {
+    "title": "Water Supply Infrastructure - gaya",
+    "organization": "Bihar Water Board",
+    "city": "gaya",
+    "state": "Bihar",
+    "value": 49931167,
+    "deadline": "2026-01-12",
+    "source": "Bihar Portal",
+    "url": "https://bihar.gov.in/tender/83931"
+  }
+]
